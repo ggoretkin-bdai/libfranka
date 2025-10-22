@@ -3,6 +3,12 @@
 [![Build Status][travis-status]][travis]
 [![codecov][codecov-status]][codecov]
 
+## RAI
+
+The `common` submodule's CMake minimum version was bumped from 3.0.2 to 3.10. The `run_mass_matrix_on_rt_ws.sh` script automatically applies this change before building.
+
+## Overview
+
 With this library, you can control research versions of Franka Robotics robots. See the [Franka Control Interface (FCI) documentation][fci-docs] for more information about what `libfranka` can do and how to set it up. The [generated API documentation][api-docs] also gives an overview of its capabilities.
 
 ## License

@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.4)
+cmake_minimum_required(VERSION 3.10)
 
 project(libfranka-examples CXX)
 
@@ -46,6 +46,7 @@ set(EXAMPLES
   motion_with_control
   motion_with_control_external_control_loop
   print_joint_poses
+  print_mass_matrix
   vacuum_object
 )
 
